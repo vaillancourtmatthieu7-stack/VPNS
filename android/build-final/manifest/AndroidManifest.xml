@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.vpns.real">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:label="VPNS"
+        android:allowBackup="false"
+        android:supportsRtl="true">
+
+        <service
+            android:name="com.vpns.real.VpnsVpnService"
+            android:permission="android.permission.BIND_VPN_SERVICE"
+            android:exported="false">
+
+            <intent-filter>
+                <action android:name="android.net.VpnService" />
+            </intent-filter>
+
+        </service>
+
+    </application>
+
+</manifest>

@@ -1,0 +1,485 @@
+DATE=Fri Aug 28 15:47:38 EDT 2026
+ANDROID=14
+SDK=34
+ABI=arm64-v8a
+USER=0
+
+============================================================
+[1] STRUCTURE PROJET
+============================================================
+/data/data/com.termux/files/home/vpns-real-rust
+/data/data/com.termux/files/home/vpns-real-rust/android
+/data/data/com.termux/files/home/vpns-real-rust/android/app
+/data/data/com.termux/files/home/vpns-real-rust/android/app/src
+/data/data/com.termux/files/home/vpns-real-rust/android/app/src/main
+/data/data/com.termux/files/home/vpns-real-rust/android/backup-before-activity-fix
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final-fixed
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final-fixed/apk
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final-fixed/apk/lib
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final-fixed/final-root
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final-fixed/final-root/lib
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final-fixed/res
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final/apk
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final/apk-bin
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final/apk-linked
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final/apk/lib
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final/classes
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final/classes/com
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final/dex
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final/final-apk
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final/final-apk/lib
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final/final-res
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final/lib
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final/lib/arm64-v8a
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final/manifest
+/data/data/com.termux/files/home/vpns-real-rust/artifacts
+/data/data/com.termux/files/home/vpns-real-rust/configs
+/data/data/com.termux/files/home/vpns-real-rust/src
+/data/data/com.termux/files/home/vpns-real-rust/src/client
+/data/data/com.termux/files/home/vpns-real-rust/src/crypto
+/data/data/com.termux/files/home/vpns-real-rust/src/dns
+/data/data/com.termux/files/home/vpns-real-rust/src/protocol
+/data/data/com.termux/files/home/vpns-real-rust/src/routing
+/data/data/com.termux/files/home/vpns-real-rust/src/server
+/data/data/com.termux/files/home/vpns-real-rust/src/transport
+/data/data/com.termux/files/home/vpns-real-rust/src/tun
+/data/data/com.termux/files/home/vpns-real-rust/target
+/data/data/com.termux/files/home/vpns-real-rust/target/debug
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/anyhow-2ebe44e3eb18d310
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/anyhow-5e0c2620ccc79901
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/anyhow-cde1842e84d16d26
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/block-buffer-70b26f223db80c56
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/bytes-ac185f6d1f88c2fd
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/cfg-if-e62d4580fe5b3e81
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/cpufeatures-2a92c7743090a41e
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/crypto-common-18657d609be3efe9
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/digest-db95dd1608812ff5
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/errno-46d815f3e27649ec
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/generic-array-266756c3eee627e3
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/generic-array-e176281579a5e48f
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/generic-array-f66719fd293564ba
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/getrandom-0eb176edeabbe604
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/getrandom-451e3b441a808ef5
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/getrandom-affe42d18673dda5
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/hex-29766e1fbbb6b334
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/hmac-78d22b216a12ad25
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/itoa-b279d50606ea41ac
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/libc-8c048354ecd2fa79
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/libc-9ee7a4284ba9b144
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/libc-b34684c64b148caa
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/lock_api-db506aafb191a953
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/memchr-46d868947da9374f
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/mio-1b4d305cedd14574
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/parking_lot-a6d4b8760f115bfe
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/parking_lot_core-78c55ee3a1fddc85
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/parking_lot_core-b709f4a87492d8da
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/parking_lot_core-e74ded0950e142b4
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/pin-project-lite-7d32b4c6ad9d460e
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/ppv-lite86-6cdb620beac74ca8
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/proc-macro2-8b9b766eac0de98f
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/proc-macro2-aa7fc2c6b191039b
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/proc-macro2-f258b3642b24fea9
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/quote-900c70c414bf3fd4
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/quote-9a50b805150883a0
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/quote-c702a8de2ba07362
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/rand-f46b9bef05ab8a6e
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/rand_chacha-12c8f03c5c650032
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/rand_core-578f05abdcb61c3d
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/scopeguard-25385f7675acb3b3
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/serde-50bd7df685722f0b
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/serde-6d3cfb2113fa9f5e
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/serde-f3904fde42725152
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/serde_core-792604b6e008e1fc
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/serde_core-a035cddbfc0f3b45
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/serde_core-af20243e3e0e9a37
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/serde_derive-9ccfa35b463fb109
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/serde_json-067cb020b858e711
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/serde_json-58b175c3115174b4
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/serde_json-af08cb5341e04934
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/sha2-57c6645656cc0ead
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/signal-hook-registry-82858ef21a9cc8b0
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/smallvec-62d1732bcea239ac
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/socket2-70236bf489864cb3
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/subtle-04035008415186c6
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/syn-493fadc24d2293bd
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/thiserror-59732d401ee35575
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/thiserror-5bb3350588209171
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/thiserror-d98a9220411773e1
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/thiserror-impl-00600a0229ef15fe
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/tokio-5bae524d823dff0c
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/tokio-macros-907c163312c8daf1
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/typenum-b5430ec03a919330
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/unicode-ident-093e6e3f8b322cd9
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/version_check-5f7f171aec404432
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/vpns-real-43627c976187265c
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/vpns-real-43ea79df218a6425
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/vpns-real-5dd9c103668cc7b0
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/vpns-real-670eb5f719bcded0
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/vpns-real-69643acce5761432
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/vpns-real-7114e515385a874f
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/vpns-real-76e35be88dbd7a94
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/vpns-real-d1dcad59d3962990
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/vpns-real-d97d70803272788c
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/vpns-real-fe050a8470362e2b
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/zerocopy-6dceeb7136f6278b
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/zerocopy-85a906e1dbca4ec1
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/zerocopy-931d0cea24aa77c3
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/zmij-418471debf63ffca
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/zmij-8e5e3d92f7cc3c02
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.fingerprint/zmij-ab167fb557d7f878
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/build
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/build/anyhow-2ebe44e3eb18d310
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/build/anyhow-5e0c2620ccc79901
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/build/generic-array-266756c3eee627e3
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/build/generic-array-f66719fd293564ba
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/build/getrandom-451e3b441a808ef5
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/build/getrandom-affe42d18673dda5
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/build/libc-8c048354ecd2fa79
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/build/libc-b34684c64b148caa
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/build/parking_lot_core-78c55ee3a1fddc85
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/build/parking_lot_core-b709f4a87492d8da
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/build/proc-macro2-8b9b766eac0de98f
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/build/proc-macro2-aa7fc2c6b191039b
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/build/quote-9a50b805150883a0
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/build/quote-c702a8de2ba07362
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/build/serde-50bd7df685722f0b
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/build/serde-6d3cfb2113fa9f5e
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/build/serde_core-792604b6e008e1fc
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/build/serde_core-af20243e3e0e9a37
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/build/serde_json-067cb020b858e711
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/build/serde_json-58b175c3115174b4
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/build/thiserror-59732d401ee35575
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/build/thiserror-d98a9220411773e1
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/build/zerocopy-6dceeb7136f6278b
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/build/zerocopy-931d0cea24aa77c3
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/build/zmij-8e5e3d92f7cc3c02
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/build/zmij-ab167fb557d7f878
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/deps
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/examples
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/incremental
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/incremental/vpns_real-05txjopppligu
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/incremental/vpns_real-0drei0d7b5nxu
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/incremental/vpns_real-0fma3iaow8vaz
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/incremental/vpns_real-1ac87k6ewna1k
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/incremental/vpns_real-30zicbg42iumg
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/incremental/vpns_real-31tasiboz1yjs
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/incremental/vpns_real-3doemilel9zsl
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/incremental/vpns_real-3s0f7kj5gl82o
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/incremental/vpns_real_tests-04cqdqgdl9a4u
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/incremental/vpns_real_tests-0eivk80a7r6x7
+/data/data/com.termux/files/home/vpns-real-rust/target/tmp
+/data/data/com.termux/files/home/vpns-real-rust/tests
+
+============================================================
+[2] FICHIERS IMPORTANTS
+============================================================
+/data/data/com.termux/files/home/vpns-real-rust/Cargo.lock
+/data/data/com.termux/files/home/vpns-real-rust/Cargo.toml
+/data/data/com.termux/files/home/vpns-real-rust/android/app/src/main/AndroidManifest.xml
+/data/data/com.termux/files/home/vpns-real-rust/android/backup-before-activity-fix/AndroidManifest.xml.bak
+/data/data/com.termux/files/home/vpns-real-rust/android/backup-before-activity-fix/AndroidManifest.xml.original
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final-fixed/AndroidManifest-check.apk
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final-fixed/VPNS-android-arm64-unsigned.apk
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final-fixed/VPNS-android-arm64.apk
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final-fixed/apk/base.apk
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final-fixed/final-root/AndroidManifest.xml
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final/VPNS-android-arm64.apk
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final/VPNS-unsigned.apk
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final/apk/AndroidManifest.xml
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final/final-apk/base.apk
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final/lib/arm64-v8a/libvpns_real.so
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final/manifest/AndroidManifest.xml
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final/vpns-final.apk
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final/vpns.apk
+/data/data/com.termux/files/home/vpns-real-rust/src/android_ffi.rs
+/data/data/com.termux/files/home/vpns-real-rust/src/client.rs
+/data/data/com.termux/files/home/vpns-real-rust/src/client/client.rs
+/data/data/com.termux/files/home/vpns-real-rust/src/crypto/authenticated_encryption.rs
+/data/data/com.termux/files/home/vpns-real-rust/src/dns/dns_proxy.rs
+/data/data/com.termux/files/home/vpns-real-rust/src/lib.rs
+/data/data/com.termux/files/home/vpns-real-rust/src/main.rs
+/data/data/com.termux/files/home/vpns-real-rust/src/protocol/packet.rs
+/data/data/com.termux/files/home/vpns-real-rust/src/routing/router.rs
+/data/data/com.termux/files/home/vpns-real-rust/src/server.rs
+/data/data/com.termux/files/home/vpns-real-rust/src/server/server.rs
+/data/data/com.termux/files/home/vpns-real-rust/src/transport/framing.rs
+/data/data/com.termux/files/home/vpns-real-rust/src/transport/replay_protection.rs
+/data/data/com.termux/files/home/vpns-real-rust/src/tun/android.rs
+/data/data/com.termux/files/home/vpns-real-rust/src/tun/tun.rs
+/data/data/com.termux/files/home/vpns-real-rust/src/tun/tun_fd.rs
+/data/data/com.termux/files/home/vpns-real-rust/src/tun/tun_linux.rs
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/.cargo-lock
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/deps/libserde_derive-9ccfa35b463fb109.so
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/deps/libthiserror_impl-00600a0229ef15fe.so
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/deps/libtokio_macros-907c163312c8daf1.so
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/deps/libvpns_real.so
+/data/data/com.termux/files/home/vpns-real-rust/target/debug/libvpns_real.so
+/data/data/com.termux/files/home/vpns-real-rust/tests/vpns_real_tests.rs
+
+============================================================
+[3] TOUS LES APK
+============================================================
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final-fixed/AndroidManifest-check.apk
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final-fixed/VPNS-android-arm64-unsigned.apk
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final-fixed/VPNS-android-arm64.apk
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final-fixed/apk/base.apk
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final/VPNS-android-arm64.apk
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final/VPNS-unsigned.apk
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final/final-apk/base.apk
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final/vpns-final.apk
+/data/data/com.termux/files/home/vpns-real-rust/android/build-final/vpns.apk
+
+============================================================
+[4] APK FINAL
+============================================================
+APK_PRESENT=OUI
+SIZE=459318 octets
+f4617d19f7ff8b9bf99b92aaf7e03d5f916cb74bee7a525afebc58401f50df1e  /data/data/com.termux/files/home/vpns-real-rust/android/build-final-fixed/VPNS-android-arm64.apk
+
+============================================================
+[5] SIGNATURE APK
+============================================================
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v3.2 scheme (APK Signature Scheme v3.2): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+
+============================================================
+[6] MANIFEST / BADGING
+============================================================
+package: name='com.vpns.real' versionCode='1' versionName='1.0.0' platformBuildVersionName='14' platformBuildVersionCode='34' compileSdkVersion='34' compileSdkVersionCodename='14'
+minSdkVersion:'24'
+targetSdkVersion:'34'
+uses-permission: name='android.permission.INTERNET'
+application: label='VPNS' icon=''
+feature-group: label=''
+  uses-feature: name='android.hardware.faketouch'
+  uses-implied-feature: name='android.hardware.faketouch' reason='default feature for all apps'
+other-services
+supports-screens: 'small' 'normal' 'large' 'xlarge'
+supports-any-density: 'true'
+locales:
+densities:
+native-code: 'arm64-v8a'
+
+============================================================
+[7] ACTIVITES DECLAREES
+============================================================
+ACTIVITY_LANCABLE=NON_DETECTEE
+
+============================================================
+[8] SERVICE VPN
+============================================================
+VPN_SERVICE=NON_DETECTE
+
+============================================================
+[9] PERMISSIONS
+============================================================
+uses-permission: name='android.permission.INTERNET'
+
+============================================================
+[10] ABI / NATIVE
+============================================================
+native-code: 'arm64-v8a'
+
+============================================================
+[11] PACKAGE VPNS
+============================================================
+PACKAGE_ATTENDU=com.vpns.real
+cmd: Failure calling service package: Failed transaction (2147483646)
+PACKAGE_INSTALLE=NON
+
+============================================================
+[12] INSTALLATEUR ANDROID
+============================================================
+  name=com.android.packageinstaller.InstallStart
+  packageName=com.google.android.packageinstaller
+    name=com.android.packageinstaller.PackageInstallerApplication
+    packageName=com.google.android.packageinstaller
+
+============================================================
+[13] APK DANS DOWNLOAD
+============================================================
+DOWNLOAD_APK=OUI
+/data/data/com.termux/files/home/storage/shared/Download/VPNS-android-arm64.apk | 459318 octets | u0_a383:media_rw
+f4617d19f7ff8b9bf99b92aaf7e03d5f916cb74bee7a525afebc58401f50df1e  /data/data/com.termux/files/home/storage/shared/Download/VPNS-android-arm64.apk
+
+============================================================
+[14] COMPARAISON SHA256
+============================================================
+SOURCE_SHA256=f4617d19f7ff8b9bf99b92aaf7e03d5f916cb74bee7a525afebc58401f50df1e
+DOWNLOAD_SHA256=f4617d19f7ff8b9bf99b92aaf7e03d5f916cb74bee7a525afebc58401f50df1e
+APK_IDENTIQUE=OUI
+
+============================================================
+[15] ERREURS TERMUX / ANDROID RECENTES
+============================================================
+08-26 12:27:43.062 30256 30256 F DEBUG   : Cmdline: /data/data/com.termux/files/home/llama.cpp/build/CMakeFiles/CMakeScratch/TryCompile-m6uVhN/cmTC_0a2d2
+08-26 12:27:43.062 30256 30256 F DEBUG   : pid: 30253, tid: 30253, name: cmTC_0a2d2  >>> /data/data/com.termux/files/home/llama.cpp/build/CMakeFiles/CMakeScratch/TryCompile-m6uVhN/cmTC_0a2d2 <<<
+08-26 12:27:43.062 30256 30256 F DEBUG   :   NOTE:   /data/data/com.termux/files/home/llama.cpp/build/CMakeFiles/CMakeScratch/TryCompile-m6uVhN/cmTC_0a2d2
+08-26 12:27:43.062 30256 30256 F DEBUG   :       #00 pc 0000000000000704  /data/data/com.termux/files/home/llama.cpp/build/CMakeFiles/CMakeScratch/TryCompile-m6uVhN/cmTC_0a2d2
+08-26 12:27:44.514 30303 30303 F DEBUG   : Cmdline: /data/data/com.termux/files/home/llama.cpp/build/CMakeFiles/CMakeScratch/TryCompile-bVF1Cu/cmTC_93e02
+08-26 12:27:44.514 30303 30303 F DEBUG   : pid: 30300, tid: 30300, name: cmTC_93e02  >>> /data/data/com.termux/files/home/llama.cpp/build/CMakeFiles/CMakeScratch/TryCompile-bVF1Cu/cmTC_93e02 <<<
+08-26 12:27:44.515 30303 30303 F DEBUG   :   NOTE:   /data/data/com.termux/files/home/llama.cpp/build/CMakeFiles/CMakeScratch/TryCompile-bVF1Cu/cmTC_93e02
+08-26 12:27:44.515 30303 30303 F DEBUG   :       #00 pc 0000000000000704  /data/data/com.termux/files/home/llama.cpp/build/CMakeFiles/CMakeScratch/TryCompile-bVF1Cu/cmTC_93e02
+08-26 12:27:46.342 30347 30347 F DEBUG   : Cmdline: /data/data/com.termux/files/home/llama.cpp/build/CMakeFiles/CMakeScratch/TryCompile-ByeXsc/cmTC_2b92d
+08-26 12:27:46.342 30347 30347 F DEBUG   : pid: 30344, tid: 30344, name: cmTC_2b92d  >>> /data/data/com.termux/files/home/llama.cpp/build/CMakeFiles/CMakeScratch/TryCompile-ByeXsc/cmTC_2b92d <<<
+08-26 12:27:46.342 30347 30347 F DEBUG   :   NOTE:   /data/data/com.termux/files/home/llama.cpp/build/CMakeFiles/CMakeScratch/TryCompile-ByeXsc/cmTC_2b92d
+08-26 12:27:46.342 30347 30347 F DEBUG   :       #00 pc 0000000000000724  /data/data/com.termux/files/home/llama.cpp/build/CMakeFiles/CMakeScratch/TryCompile-ByeXsc/cmTC_2b92d
+08-26 12:27:48.191 30394 30394 F DEBUG   : Cmdline: /data/data/com.termux/files/home/llama.cpp/build/CMakeFiles/CMakeScratch/TryCompile-p6tefu/cmTC_c4db9
+08-26 12:27:48.191 30394 30394 F DEBUG   : pid: 30391, tid: 30391, name: cmTC_c4db9  >>> /data/data/com.termux/files/home/llama.cpp/build/CMakeFiles/CMakeScratch/TryCompile-p6tefu/cmTC_c4db9 <<<
+08-26 12:27:48.191 30394 30394 F DEBUG   :   NOTE:   /data/data/com.termux/files/home/llama.cpp/build/CMakeFiles/CMakeScratch/TryCompile-p6tefu/cmTC_c4db9
+08-26 12:27:48.191 30394 30394 F DEBUG   :       #00 pc 0000000000000ae0  /data/data/com.termux/files/home/llama.cpp/build/CMakeFiles/CMakeScratch/TryCompile-p6tefu/cmTC_c4db9
+08-28 15:39:15.022 13650 13650 D VRI[TermuxActivity]: update {(0,0)(fillxfill) sim={adjust=resize} ty=BASE_APPLICATION wanim=0x10302fe
+08-28 15:39:15.022 13650 13650 D VRI[TermuxActivity]:   fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED TRANSLUCENT_STATUS TRANSLUCENT_NAVIGATION DRAWS_SYSTEM_BAR_BACKGROUNDS
+08-28 15:39:15.022 13650 13650 D VRI[TermuxActivity]:   pfl=NO_MOVE_ANIMATION FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+08-28 15:39:15.022 13650 13650 D VRI[TermuxActivity]:   bhv=DEFAULT
+08-28 15:39:15.022 13650 13650 D VRI[TermuxActivity]:   fitSides=} by setLayoutParams
+08-28 15:39:15.024 13650 13650 D VRI[TermuxActivity]: update {(0,0)(fillxfill) sim={adjust=resize} ty=BASE_APPLICATION wanim=0x10302fe
+08-28 15:39:15.024 13650 13650 D VRI[TermuxActivity]:   fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED TRANSLUCENT_STATUS TRANSLUCENT_NAVIGATION DRAWS_SYSTEM_BAR_BACKGROUNDS
+08-28 15:39:15.024 13650 13650 D VRI[TermuxActivity]:   pfl=NO_MOVE_ANIMATION FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+08-28 15:39:15.024 13650 13650 D VRI[TermuxActivity]:   bhv=DEFAULT
+08-28 15:39:15.024 13650 13650 D VRI[TermuxActivity]:   fitSides=} by setLayoutParams
+08-28 15:39:15.025 13650 13650 D VRI[TermuxActivity]: update {(0,0)(fillxfill) sim={adjust=resize forwardNavigation} ty=BASE_APPLICATION wanim=0x10302fe
+08-28 15:39:15.025 13650 13650 D VRI[TermuxActivity]:   fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED TRANSLUCENT_STATUS TRANSLUCENT_NAVIGATION DRAWS_SYSTEM_BAR_BACKGROUNDS
+08-28 15:39:15.025 13650 13650 D VRI[TermuxActivity]:   pfl=NO_MOVE_ANIMATION FORCE_DRAW_STATUS_BAR_BACKGROUND USE_BLAST FIT_INSETS_CONTROLLED
+08-28 15:39:15.025 13650 13650 D VRI[TermuxActivity]:   vsysui=LAYOUT_STABLE LAYOUT_HIDE_NAVIGATION LAYOUT_FULLSCREEN
+08-28 15:39:15.025 13650 13650 D VRI[TermuxActivity]:   bhv=DEFAULT
+08-28 15:39:15.025 13650 13650 D VRI[TermuxActivity]:   fitSides=} by setLayoutParams
+08-28 15:40:43.490 13650 13650 D VRI[TermuxActivity]: update {(0,0)(fillxfill) sim={adjust=resize} ty=BASE_APPLICATION wanim=0x10302fe
+08-28 15:40:43.490 13650 13650 D VRI[TermuxActivity]:   fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED TRANSLUCENT_STATUS TRANSLUCENT_NAVIGATION DRAWS_SYSTEM_BAR_BACKGROUNDS
+08-28 15:40:43.490 13650 13650 D VRI[TermuxActivity]:   pfl=NO_MOVE_ANIMATION FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+08-28 15:40:43.490 13650 13650 D VRI[TermuxActivity]:   bhv=DEFAULT
+08-28 15:40:43.490 13650 13650 D VRI[TermuxActivity]:   fitSides=} by setLayoutParams
+08-28 15:40:43.492 13650 13650 D VRI[TermuxActivity]: update {(0,0)(fillxfill) sim={adjust=resize} ty=BASE_APPLICATION wanim=0x10302fe
+08-28 15:40:43.492 13650 13650 D VRI[TermuxActivity]:   fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED TRANSLUCENT_STATUS TRANSLUCENT_NAVIGATION DRAWS_SYSTEM_BAR_BACKGROUNDS
+08-28 15:40:43.492 13650 13650 D VRI[TermuxActivity]:   pfl=NO_MOVE_ANIMATION FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+08-28 15:40:43.492 13650 13650 D VRI[TermuxActivity]:   bhv=DEFAULT
+08-28 15:40:43.492 13650 13650 D VRI[TermuxActivity]:   fitSides=} by setLayoutParams
+08-28 15:40:43.493 13650 13650 D VRI[TermuxActivity]: update {(0,0)(fillxfill) sim={adjust=resize forwardNavigation} ty=BASE_APPLICATION wanim=0x10302fe
+08-28 15:40:43.493 13650 13650 D VRI[TermuxActivity]:   fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED TRANSLUCENT_STATUS TRANSLUCENT_NAVIGATION DRAWS_SYSTEM_BAR_BACKGROUNDS
+08-28 15:40:43.493 13650 13650 D VRI[TermuxActivity]:   pfl=NO_MOVE_ANIMATION FORCE_DRAW_STATUS_BAR_BACKGROUND USE_BLAST FIT_INSETS_CONTROLLED
+08-28 15:40:43.493 13650 13650 D VRI[TermuxActivity]:   vsysui=LAYOUT_STABLE LAYOUT_HIDE_NAVIGATION LAYOUT_FULLSCREEN
+08-28 15:40:43.493 13650 13650 D VRI[TermuxActivity]:   bhv=DEFAULT
+08-28 15:40:43.493 13650 13650 D VRI[TermuxActivity]:   fitSides=} by setLayoutParams
+08-28 15:41:26.153 13650 13650 D VRI[TermuxActivity]: update {(0,0)(fillxfill) sim={adjust=resize} ty=BASE_APPLICATION wanim=0x10302fe
+08-28 15:41:26.153 13650 13650 D VRI[TermuxActivity]:   fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED TRANSLUCENT_STATUS TRANSLUCENT_NAVIGATION DRAWS_SYSTEM_BAR_BACKGROUNDS
+08-28 15:41:26.153 13650 13650 D VRI[TermuxActivity]:   pfl=NO_MOVE_ANIMATION FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+08-28 15:41:26.153 13650 13650 D VRI[TermuxActivity]:   bhv=DEFAULT
+08-28 15:41:26.153 13650 13650 D VRI[TermuxActivity]:   fitSides=} by setLayoutParams
+08-28 15:41:26.154 13650 13650 D VRI[TermuxActivity]: update {(0,0)(fillxfill) sim={adjust=resize} ty=BASE_APPLICATION wanim=0x10302fe
+08-28 15:41:26.154 13650 13650 D VRI[TermuxActivity]:   fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED TRANSLUCENT_STATUS TRANSLUCENT_NAVIGATION DRAWS_SYSTEM_BAR_BACKGROUNDS
+08-28 15:41:26.154 13650 13650 D VRI[TermuxActivity]:   pfl=NO_MOVE_ANIMATION FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+08-28 15:41:26.154 13650 13650 D VRI[TermuxActivity]:   bhv=DEFAULT
+08-28 15:41:26.154 13650 13650 D VRI[TermuxActivity]:   fitSides=} by setLayoutParams
+08-28 15:41:26.156 13650 13650 D VRI[TermuxActivity]: update {(0,0)(fillxfill) sim={adjust=resize forwardNavigation} ty=BASE_APPLICATION wanim=0x10302fe
+08-28 15:41:26.156 13650 13650 D VRI[TermuxActivity]:   fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED TRANSLUCENT_STATUS TRANSLUCENT_NAVIGATION DRAWS_SYSTEM_BAR_BACKGROUNDS
+08-28 15:41:26.156 13650 13650 D VRI[TermuxActivity]:   pfl=NO_MOVE_ANIMATION FORCE_DRAW_STATUS_BAR_BACKGROUND USE_BLAST FIT_INSETS_CONTROLLED
+08-28 15:41:26.156 13650 13650 D VRI[TermuxActivity]:   vsysui=LAYOUT_STABLE LAYOUT_HIDE_NAVIGATION LAYOUT_FULLSCREEN
+08-28 15:41:26.156 13650 13650 D VRI[TermuxActivity]:   bhv=DEFAULT
+08-28 15:41:26.156 13650 13650 D VRI[TermuxActivity]:   fitSides=} by setLayoutParams
+08-28 15:41:36.148 13650 13650 D VRI[TermuxActivity]: update {(0,0)(fillxfill) sim={adjust=resize} ty=BASE_APPLICATION wanim=0x10302fe
+08-28 15:41:36.148 13650 13650 D VRI[TermuxActivity]:   fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED TRANSLUCENT_STATUS TRANSLUCENT_NAVIGATION DRAWS_SYSTEM_BAR_BACKGROUNDS
+08-28 15:41:36.148 13650 13650 D VRI[TermuxActivity]:   pfl=NO_MOVE_ANIMATION FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+08-28 15:41:36.148 13650 13650 D VRI[TermuxActivity]:   bhv=DEFAULT
+08-28 15:41:36.148 13650 13650 D VRI[TermuxActivity]:   fitSides=} by setLayoutParams
+08-28 15:41:36.150 13650 13650 D VRI[TermuxActivity]: update {(0,0)(fillxfill) sim={adjust=resize} ty=BASE_APPLICATION wanim=0x10302fe
+08-28 15:41:36.150 13650 13650 D VRI[TermuxActivity]:   fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED TRANSLUCENT_STATUS TRANSLUCENT_NAVIGATION DRAWS_SYSTEM_BAR_BACKGROUNDS
+08-28 15:41:36.150 13650 13650 D VRI[TermuxActivity]:   pfl=NO_MOVE_ANIMATION FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+08-28 15:41:36.150 13650 13650 D VRI[TermuxActivity]:   bhv=DEFAULT
+08-28 15:41:36.150 13650 13650 D VRI[TermuxActivity]:   fitSides=} by setLayoutParams
+08-28 15:46:49.104 13650 13650 I ImeTracker: com.termux:4c684ab9: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+08-28 15:46:49.105 13650 13650 I ImeTracker: com.termux:4c684ab9: onFailed at PHASE_CLIENT_VIEW_SERVED
+08-28 15:46:49.105 13650 13650 W InputMethodManager: Ignoring showSoftInput() as view=com.termux.view.TerminalView{15fbd35 VFED.V.L. .F...... 0,0-712,1336 #7f080191 app:id/terminal_view} is not served. servedView = null
+08-28 15:46:49.105 13650 13650 W InputMethodManager: Ignoring showSoftInput() as view=com.termux.view.TerminalView{15fbd35 VFED.V.L. .F...... 0,0-712,1336 #7f080191 app:id/terminal_view} is not served.
+08-28 15:46:49.304 13650 13650 I ImeTracker: com.termux:3d53528c: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+08-28 15:46:49.304 13650 13650 I ImeTracker: com.termux:3d53528c: onFailed at PHASE_CLIENT_VIEW_SERVED
+08-28 15:46:49.304 13650 13650 W InputMethodManager: Ignoring showSoftInput() as view=com.termux.view.TerminalView{15fbd35 VFED.V.L. .F...... 0,0-712,1336 #7f080191 app:id/terminal_view} is not served. servedView = null
+08-28 15:46:49.316 13650 13650 W InputMethodManager: Ignoring showSoftInput() as view=com.termux.view.TerminalView{15fbd35 VFED.V.L. .F...... 0,0-712,1336 #7f080191 app:id/terminal_view} is not served.
+08-28 15:46:49.658 13650 13650 I ImeTracker: com.termux:35652852: onShown
+08-28 15:46:53.863 13650 13665 D BufferQueueProducer: [VRI[TermuxActivity]#3693(BLAST Consumer)3693](id:355200000e6d,api:1,p:13650,c:13650) disconnect: api 1
+08-28 15:46:53.897 13650 13650 I ImeTracker: com.termux:79835060: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+08-28 15:46:53.897 13650 13650 I ImeTracker: com.termux:79835060: onFailed at PHASE_CLIENT_VIEW_SERVED
+08-28 15:47:36.488 13650 13650 W com.termux: type=1400 audit(0.0:398819): avc:  granted  { execute } for  name="login" dev="dm-55" ino=60355 scontext=u:r:untrusted_app_27:s0:c147,c257,c512,c768 tcontext=u:object_r:app_data_file:s0:c147,c257,c512,c768 tclass=file app=com.termux.api
+08-28 15:47:36.504 25471 25471 W com.termux: type=1400 audit(0.0:398820): avc:  granted  { execute } for  name="login" dev="dm-55" ino=60355 scontext=u:r:untrusted_app_27:s0:c147,c257,c512,c768 tcontext=u:object_r:app_data_file:s0:c147,c257,c512,c768 tclass=file app=com.termux.api
+08-28 15:47:36.504 25471 25471 W com.termux: type=1400 audit(0.0:398821): avc:  granted  { execute_no_trans } for  path="/data/data/com.termux/files/usr/bin/login" dev="dm-55" ino=60355 scontext=u:r:untrusted_app_27:s0:c147,c257,c512,c768 tcontext=u:object_r:app_data_file:s0:c147,c257,c512,c768 tclass=file app=com.termux.api
+08-28 15:47:36.508 25471 25471 W com.termux: type=1400 audit(0.0:398822): avc:  granted  { execute } for  name="dash" dev="dm-55" ino=59372 scontext=u:r:untrusted_app_27:s0:c147,c257,c512,c768 tcontext=u:object_r:app_data_file:s0:c147,c257,c512,c768 tclass=file app=com.termux.api
+08-28 15:47:36.520 25471 25471 W login   : type=1400 audit(0.0:398823): avc:  granted  { execute } for  path="/data/data/com.termux/files/usr/bin/dash" dev="dm-55" ino=59372 scontext=u:r:untrusted_app_27:s0:c147,c257,c512,c768 tcontext=u:object_r:app_data_file:s0:c147,c257,c512,c768 tclass=file app=com.termux.api
+08-28 15:47:36.528 25471 25471 W login   : type=1400 audit(0.0:398824): avc:  denied  { search } for  name="tests" dev="dm-55" ino=110 scontext=u:r:untrusted_app_27:s0:c147,c257,c512,c768 tcontext=u:object_r:shell_test_data_file:s0 tclass=dir permissive=0 app=com.termux.api
+08-28 15:47:36.528 25471 25471 W login   : type=1400 audit(0.0:398825): avc:  denied  { search } for  name="tests" dev="dm-55" ino=110 scontext=u:r:untrusted_app_27:s0:c147,c257,c512,c768 tcontext=u:object_r:shell_test_data_file:s0 tclass=dir permissive=0 app=com.termux.api
+08-28 15:47:36.528 25471 25471 W login   : type=1400 audit(0.0:398826): avc:  denied  { search } for  name="tests" dev="dm-55" ino=110 scontext=u:r:untrusted_app_27:s0:c147,c257,c512,c768 tcontext=u:object_r:shell_test_data_file:s0 tclass=dir permissive=0 app=com.termux.api
+08-28 15:47:36.548 13650 13650 D VRI[TermuxActivity]: update {(0,0)(fillxfill) sim={adjust=resize} ty=BASE_APPLICATION wanim=0x10302fe
+08-28 15:47:36.548 13650 13650 D VRI[TermuxActivity]:   fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED TRANSLUCENT_STATUS TRANSLUCENT_NAVIGATION DRAWS_SYSTEM_BAR_BACKGROUNDS
+08-28 15:47:36.548 13650 13650 D VRI[TermuxActivity]:   pfl=NO_MOVE_ANIMATION FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+08-28 15:47:36.548 13650 13650 D VRI[TermuxActivity]:   bhv=DEFAULT
+08-28 15:47:36.548 13650 13650 D VRI[TermuxActivity]:   fitSides=} by setLayoutParams
+08-28 15:47:36.549 13650 13650 D VRI[TermuxActivity]: update {(0,0)(fillxfill) sim={adjust=resize} ty=BASE_APPLICATION wanim=0x10302fe
+08-28 15:47:36.549 13650 13650 D VRI[TermuxActivity]:   fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED TRANSLUCENT_STATUS TRANSLUCENT_NAVIGATION DRAWS_SYSTEM_BAR_BACKGROUNDS
+08-28 15:47:36.549 13650 13650 D VRI[TermuxActivity]:   pfl=NO_MOVE_ANIMATION FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+08-28 15:47:36.549 13650 13650 D VRI[TermuxActivity]:   bhv=DEFAULT
+08-28 15:47:36.549 13650 13650 D VRI[TermuxActivity]:   fitSides=} by setLayoutParams
+08-28 15:47:36.722 13650 13650 I ImeTracker: com.termux:abcb79b5: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+08-28 15:47:36.722 13650 13650 D InputMethodManager: showSoftInput() view=com.termux.view.TerminalView{8191c87 VFED.V.L. .F...... 0,0-712,1336 #7f080191 app:id/terminal_view aid=1073741825} flags=0 reason=SHOW_SOFT_INPUT
+08-28 15:47:36.887 13650 13650 I ImeTracker: com.termux:23025ac9: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+08-28 15:47:36.887 13650 13650 D InputMethodManager: showSoftInput() view=com.termux.view.TerminalView{8191c87 VFED.V.L. .F...... 0,0-712,857 #7f080191 app:id/terminal_view aid=1073741825} flags=0 reason=SHOW_SOFT_INPUT
+08-28 15:47:36.890 13650 13650 I ImeTracker: com.termux:23025ac9: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+08-28 15:47:37.061 13650 13650 I ImeTracker: com.termux:abcb79b5: onShown
+08-28 15:47:38.952 25494 25494 W bash    : type=1400 audit(0.0:398918): avc:  granted  { execute } for  name="coreutils" dev="dm-55" ino=54727 scontext=u:r:untrusted_app_27:s0:c147,c257,c512,c768 tcontext=u:object_r:app_data_file:s0:c147,c257,c512,c768 tclass=file app=com.termux.api
+08-28 15:47:38.952 25493 25493 W bash    : type=1400 audit(0.0:398917): avc:  granted  { execute } for  name="coreutils" dev="dm-55" ino=54727 scontext=u:r:untrusted_app_27:s0:c147,c257,c512,c768 tcontext=u:object_r:app_data_file:s0:c147,c257,c512,c768 tclass=file app=com.termux.api
+08-28 15:47:38.952 25493 25493 W bash    : type=1400 audit(0.0:398919): avc:  granted  { execute } for  name="coreutils" dev="dm-55" ino=54727 scontext=u:r:untrusted_app_27:s0:c147,c257,c512,c768 tcontext=u:object_r:app_data_file:s0:c147,c257,c512,c768 tclass=file app=com.termux.api
+08-28 15:47:38.952 25494 25494 W bash    : type=1400 audit(0.0:398920): avc:  granted  { execute } for  name="coreutils" dev="dm-55" ino=54727 scontext=u:r:untrusted_app_27:s0:c147,c257,c512,c768 tcontext=u:object_r:app_data_file:s0:c147,c257,c512,c768 tclass=file app=com.termux.api
+08-28 15:47:38.952 25493 25493 W bash    : type=1400 audit(0.0:398922): avc:  granted  { execute_no_trans } for  path="/data/data/com.termux/files/usr/bin/coreutils" dev="dm-55" ino=54727 scontext=u:r:untrusted_app_27:s0:c147,c257,c512,c768 tcontext=u:object_r:app_data_file:s0:c147,c257,c512,c768 tclass=file app=com.termux.api
+08-28 15:47:39.768 13650 13650 I ImeTracker: com.termux:36c66ded: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+08-28 15:47:39.768 13650 13650 I ImeTracker: com.termux:30559967: onHidden
+08-28 15:47:40.466 13650 13650 I ImeTracker: com.termux:8bfff343: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+08-28 15:47:40.466 13650 13650 D InputMethodManager: showSoftInput() view=com.termux.view.TerminalView{8191c87 VFED.V.L. .F...... 0,0-712,1336 #7f080191 app:id/terminal_view aid=1073741825} flags=0 reason=SHOW_SOFT_INPUT
+08-28 15:47:40.572 25499 25499 W main    : type=1400 audit(0.0:398985): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=115 scontext=u:r:untrusted_app_27:s0:c147,c257,c512,c768 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0 app=com.termux.api
+08-28 15:47:40.572 25499 25499 W main    : type=1400 audit(0.0:398986): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=115 scontext=u:r:untrusted_app_27:s0:c147,c257,c512,c768 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0 app=com.termux.api
+08-28 15:47:40.572 25499 25499 W main    : type=1400 audit(0.0:398987): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=115 scontext=u:r:untrusted_app_27:s0:c147,c257,c512,c768 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0 app=com.termux.api
+08-28 15:47:40.769 13650 13650 I ImeTracker: com.termux:8bfff343: onShown
+08-28 15:47:40.838 25499 25499 D AndroidRuntime: Calling main entry com.termux.termuxam.Am
+08-28 15:47:40.892 25522 25522 W bash    : type=1400 audit(0.0:398988): avc:  granted  { execute } for  name="find" dev="dm-55" ino=57662 scontext=u:r:untrusted_app_27:s0:c147,c257,c512,c768 tcontext=u:object_r:app_data_file:s0:c147,c257,c512,c768 tclass=file app=com.termux.api
+08-28 15:47:40.896 25522 25522 W bash    : type=1400 audit(0.0:398989): avc:  granted  { execute } for  name="find" dev="dm-55" ino=57662 scontext=u:r:untrusted_app_27:s0:c147,c257,c512,c768 tcontext=u:object_r:app_data_file:s0:c147,c257,c512,c768 tclass=file app=com.termux.api
+08-28 15:47:41.676 25531 25531 W java    : type=1400 audit(0.0:399136): avc:  denied  { read } for  name="if_inet6" dev="proc" ino=4026532107 scontext=u:r:untrusted_app_27:s0:c147,c257,c512,c768 tcontext=u:object_r:proc_net:s0 tclass=file permissive=0 app=com.termux.api
+08-28 15:47:42.100 25550 25550 W bash    : type=1400 audit(0.0:399137): avc:  granted  { execute } for  name="aapt2" dev="dm-55" ino=331612 scontext=u:r:untrusted_app_27:s0:c147,c257,c512,c768 tcontext=u:object_r:app_data_file:s0:c147,c257,c512,c768 tclass=file app=com.termux.api
+08-28 15:47:42.100 25550 25550 W bash    : type=1400 audit(0.0:399138): avc:  granted  { execute } for  name="aapt2" dev="dm-55" ino=331612 scontext=u:r:untrusted_app_27:s0:c147,c257,c512,c768 tcontext=u:object_r:app_data_file:s0:c147,c257,c512,c768 tclass=file app=com.termux.api
+08-28 15:47:42.100 25550 25550 W bash    : type=1400 audit(0.0:399139): avc:  granted  { execute_no_trans } for  path="/data/data/com.termux/files/usr/bin/aapt2" dev="dm-55" ino=331612 scontext=u:r:untrusted_app_27:s0:c147,c257,c512,c768 tcontext=u:object_r:app_data_file:s0:c147,c257,c512,c768 tclass=file app=com.termux.api
+08-28 15:47:42.104 25550 25550 W aapt2   : type=1400 audit(0.0:399140): avc:  granted  { execute } for  path="/data/data/com.termux/files/usr/bin/aapt2" dev="dm-55" ino=331612 scontext=u:r:untrusted_app_27:s0:c147,c257,c512,c768 tcontext=u:object_r:app_data_file:s0:c147,c257,c512,c768 tclass=file app=com.termux.api
+08-28 15:47:42.364 25560 25560 W cmd     : Failure calling service package: Failed transaction (2147483646)
+
+============================================================
+[16] TESTS SANS INSTALLATION
+============================================================
+PM_INSTALL_TEST=NON_EXECUTE
+AUCUNE_INSTALLATION
+AUCUNE_DESINSTALLATION
+AUCUNE_MODIFICATION
+
+============================================================
+[17] CONTROLE INTEGRITE
+============================================================
+APK=INCHANGE
+PROJET=INCHANGE
+KERNEL_CORE=INCHANGE
+
+============================================================
+[18] CONCLUSION AUTOMATIQUE
+============================================================
+RESULTAT=APK_TECHNIQUEMENT_VALIDE
+ATTENTION=INSTALLATION_ANDROID_NON_CONFIRMEE
+
+============================================================
+             FIN DU DIAGNOSTIC FINAL
+============================================================
+AUCUNE_MODIFICATION_EFFECTUEE
+APK=INCHANGE
+PROJET=INCHANGE
+KERNEL_CORE=INCHANGE
+============================================================

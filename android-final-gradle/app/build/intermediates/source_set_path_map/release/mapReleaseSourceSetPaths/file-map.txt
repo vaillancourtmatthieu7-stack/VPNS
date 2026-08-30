@@ -1,0 +1,7 @@
+com.vpns.real.app-pngs-0 /data/data/com.termux/files/home/vpns-real-rust/android-final-gradle/app/build/generated/res/pngs/release
+com.vpns.real.app-resValues-1 /data/data/com.termux/files/home/vpns-real-rust/android-final-gradle/app/build/generated/res/resValues/release
+com.vpns.real.app-packageReleaseResources-2 /data/data/com.termux/files/home/vpns-real-rust/android-final-gradle/app/build/intermediates/incremental/release/packageReleaseResources/merged.dir
+com.vpns.real.app-packageReleaseResources-3 /data/data/com.termux/files/home/vpns-real-rust/android-final-gradle/app/build/intermediates/incremental/release/packageReleaseResources/stripped.dir
+com.vpns.real.app-release-4 /data/data/com.termux/files/home/vpns-real-rust/android-final-gradle/app/build/intermediates/merged_res/release/mergeReleaseResources
+com.vpns.real.app-main-5 /data/data/com.termux/files/home/vpns-real-rust/android-final-gradle/app/src/main/res
+com.vpns.real.app-release-6 /data/data/com.termux/files/home/vpns-real-rust/android-final-gradle/app/src/release/res

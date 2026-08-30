@@ -1,0 +1,36 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.vpns.real.app-release-4:/values_values.arsc.flat",
+            "map": [
+                {
+                    "source": "/data/data/com.termux/files/home/vpns-real-rust/android-final-gradle/app/src/main/res/values/strings.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "41",
+                        "endOffsets": "92"
+                    }
+                },
+                {
+                    "source": "/data/data/com.termux/files/home/vpns-real-rust/android-final-gradle/app/src/main/res/values/styles.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "85",
+                        "endOffsets": "136"
+                    },
+                    "to": {
+                        "startLines": "3",
+                        "startColumns": "4",
+                        "startOffsets": "97",
+                        "endColumns": "85",
+                        "endOffsets": "178"
+                    }
+                }
+            ]
+        }
+    ]
+}

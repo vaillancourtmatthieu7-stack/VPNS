@@ -1,0 +1,61 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.vpns.real"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/data/data/com.termux/files/home/vpns-real-rust/android-final-gradle/app/src/main/AndroidManifest.xml:3:5-66
+11-->/data/data/com.termux/files/home/vpns-real-rust/android-final-gradle/app/src/main/AndroidManifest.xml:3:22-64
+12
+13    <application
+13-->/data/data/com.termux/files/home/vpns-real-rust/android-final-gradle/app/src/main/AndroidManifest.xml:4:5-25:19
+14        android:allowBackup="false"
+14-->/data/data/com.termux/files/home/vpns-real-rust/android-final-gradle/app/src/main/AndroidManifest.xml:5:9-36
+15        android:extractNativeLibs="false"
+16        android:label="VPNS"
+16-->/data/data/com.termux/files/home/vpns-real-rust/android-final-gradle/app/src/main/AndroidManifest.xml:6:9-29
+17        android:supportsRtl="true"
+17-->/data/data/com.termux/files/home/vpns-real-rust/android-final-gradle/app/src/main/AndroidManifest.xml:7:9-35
+18        android:theme="@style/AppTheme" >
+18-->/data/data/com.termux/files/home/vpns-real-rust/android-final-gradle/app/src/main/AndroidManifest.xml:8:9-40
+19        <activity
+19-->/data/data/com.termux/files/home/vpns-real-rust/android-final-gradle/app/src/main/AndroidManifest.xml:9:9-16:20
+20            android:name="com.vpns.real.MainActivity"
+20-->/data/data/com.termux/files/home/vpns-real-rust/android-final-gradle/app/src/main/AndroidManifest.xml:10:13-41
+21            android:exported="true" >
+21-->/data/data/com.termux/files/home/vpns-real-rust/android-final-gradle/app/src/main/AndroidManifest.xml:11:13-36
+22            <intent-filter>
+22-->/data/data/com.termux/files/home/vpns-real-rust/android-final-gradle/app/src/main/AndroidManifest.xml:12:13-15:29
+23                <action android:name="android.intent.action.MAIN" />
+23-->/data/data/com.termux/files/home/vpns-real-rust/android-final-gradle/app/src/main/AndroidManifest.xml:13:17-68
+23-->/data/data/com.termux/files/home/vpns-real-rust/android-final-gradle/app/src/main/AndroidManifest.xml:13:25-66
+24
+25                <category android:name="android.intent.category.LAUNCHER" />
+25-->/data/data/com.termux/files/home/vpns-real-rust/android-final-gradle/app/src/main/AndroidManifest.xml:14:17-76
+25-->/data/data/com.termux/files/home/vpns-real-rust/android-final-gradle/app/src/main/AndroidManifest.xml:14:27-74
+26            </intent-filter>
+27        </activity>
+28
+29        <service
+29-->/data/data/com.termux/files/home/vpns-real-rust/android-final-gradle/app/src/main/AndroidManifest.xml:17:9-24:19
+30            android:name="com.vpns.real.VpnsVpnService"
+30-->/data/data/com.termux/files/home/vpns-real-rust/android-final-gradle/app/src/main/AndroidManifest.xml:18:13-43
+31            android:exported="false"
+31-->/data/data/com.termux/files/home/vpns-real-rust/android-final-gradle/app/src/main/AndroidManifest.xml:20:13-37
+32            android:permission="android.permission.BIND_VPN_SERVICE" >
+32-->/data/data/com.termux/files/home/vpns-real-rust/android-final-gradle/app/src/main/AndroidManifest.xml:19:13-69
+33            <intent-filter>
+33-->/data/data/com.termux/files/home/vpns-real-rust/android-final-gradle/app/src/main/AndroidManifest.xml:21:13-23:29
+34                <action android:name="android.net.VpnService" />
+34-->/data/data/com.termux/files/home/vpns-real-rust/android-final-gradle/app/src/main/AndroidManifest.xml:22:17-64
+34-->/data/data/com.termux/files/home/vpns-real-rust/android-final-gradle/app/src/main/AndroidManifest.xml:22:25-62
+35            </intent-filter>
+36        </service>
+37    </application>
+38
+39</manifest>
